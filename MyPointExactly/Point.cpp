@@ -17,12 +17,15 @@ Point::Point(int x, int y)
 Point::Point(const Point& other)
 {
 	delete []_coord;
-	_coord = other._coord;
+	//the bug on part 3 was that we did a shallow copy to 'other' inside this method
+	
+	_coord = new int[2];
+	memcpy(_coord, other._coord, 2 * sizeof(int));
 }
 
 Point::~Point()
 {
-	delete []_coord;
+	delete [] _coord;
 }
 
 Point& Point::operator=(const Point& other)
