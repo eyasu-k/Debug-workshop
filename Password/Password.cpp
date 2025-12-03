@@ -22,4 +22,6 @@ int main()
 		std::cout << "Congratulations\n";
 
 	return 0;
+
+	//i used the 'auto' window in the debugger to change pwd.incorrect from true to false after reaching the BP on line 20
 }
