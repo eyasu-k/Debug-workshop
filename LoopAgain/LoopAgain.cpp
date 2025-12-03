@@ -2,7 +2,9 @@
 
 int main()
 {
-	unsigned int size = 0;
+	//the program pints the first 'size' digits of a fibonancii series
+	//size used to be unsigned int so, when the size can never be less than 0. because of the the while loop is infinite
+	int size = 0;
 
 	int t1 = 0, t2 = 1;
 
