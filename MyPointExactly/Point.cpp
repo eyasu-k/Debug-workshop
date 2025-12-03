@@ -29,8 +29,7 @@ Point& Point::operator=(const Point& other)
 {
 	delete []_coord;
 	_coord = new int[2];
-	for (int i = 0; i < 2; i++)
-		_coord[i] = other._coord[i]; //used for loop to copy the cords from other instead of using memcpy
+	memcpy(_coord, other._coord, 2*sizeof(other._coord[0]));
 	return *this;
 }
 
