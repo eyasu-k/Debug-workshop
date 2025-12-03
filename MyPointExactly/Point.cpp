@@ -30,6 +30,10 @@ Point::~Point()
 
 Point& Point::operator=(const Point& other)
 {
+	if (other._coord == this->_coord)
+	{
+		return *this;
+	}
 	delete []_coord;
 	_coord = new int[2];
 	memcpy(_coord, other._coord, 2*sizeof(other._coord[0]));
